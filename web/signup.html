@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Thai Art & Culture</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            background-image: url('login_bg_1764143322353.png');
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><span>⚜️</span> Thai Culture</a>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+        </div>
+    </nav>
+
+    <div class="auth-container">
+        <div class="auth-box">
+            <h2>Sign Up</h2>
+            <form action="login.html">
+                <div class="form-group">
+                    <label for="firstname">First Name</label>
+                    <input type="text" id="firstname" name="firstname" required placeholder="Enter your first name">
+                </div>
+                <div class="form-group">
+                    <label for="lastname">Last Name</label>
+                    <input type="text" id="lastname" name="lastname" required placeholder="Enter your last name">
+                </div>
+                <div class="form-group">
+                    <label for="province">Province</label>
+                    <select id="province" name="province" required>
+                        <option value="" disabled selected>Select your province</option>
+                        <option value="bangkok">Bangkok</option>
+                        <option value="chiangmai">Chiang Mai</option>
+                        <option value="phuket">Phuket</option>
+                        <option value="khonkaen">Khon Kaen</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="nationality">Nationality</label>
+                    <input type="text" id="nationality" name="nationality" required
+                        placeholder="Enter your nationality">
+                </div>
+                <button type="submit" class="btn-submit">Sign Up</button>
+            </form>
+            <p style="margin-top: 1rem; color: #ccc;">Already have an account? <a href="login.html"
+                    style="color: var(--primary-gold);">Login</a></p>
+        </div>
+    </div>
+</body>
+
+</html>
